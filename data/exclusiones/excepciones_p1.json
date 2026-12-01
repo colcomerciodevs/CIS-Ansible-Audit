@@ -1,8 +1,8 @@
 {
- "generado": "2026-11-10T12:20:31-05:00",
+ "generado": "2026-12-01T11:22:11-05:00",
  "fuente": {
   "archivo": "input/baseline/Linea Base - Analisis de Impacto _Parte1.xlsx",
-  "sha256": "db68b10bdc858a5b27cb93e49000b21aef155cc8d13cc5e8834c162745e2f352",
+  "sha256": "dc714de96ca8df5a1901092c7d9a0c590cc779144f0030b5da3a719e8f746931",
   "columna": "Exclusiones de Infraestructura",
   "origen": "LINEA_BASE_P1"
  },
@@ -74,7 +74,9 @@
     "tux",
     "aromero",
     "csotomonte",
-    "jcastano"
+    "jcastano",
+    "cchaves",
+    "jcantor"
    ],
    "valor": null,
    "motivo": "Usuarios autorizados por Infraestructura para utilizar el comando su.",
@@ -110,7 +112,9 @@
     "alktstems",
     "aromero",
     "csotomonte",
-    "jcastano"
+    "jcastano",
+    "cchaves",
+    "jcantor"
    ],
    "valor": null,
    "motivo": "Usuarios críticos que no deben ser afectados por la política de expiración de contraseñas (PASS_MAX_DAYS); aromero, csotomonte y jcastano aprobados por decisión de Infraestructura.",
@@ -133,7 +137,9 @@
     "aromero",
     "csotomonte",
     "jcastano",
-    "tux"
+    "tux",
+    "cchaves",
+    "jcantor"
    ],
    "valor": null,
    "motivo": "Cuentas aprobadas por Infraestructura como excepción a los días mínimos entre cambios de contraseña (PASS_MIN_DAYS).",

@@ -1,16 +1,16 @@
 {
- "generado": "2026-11-10T12:20:30-05:00",
+ "generado": "2026-12-01T11:22:10-05:00",
  "descripcion": "Matriz de alcance de la Parte 1 (análisis, alcance y mapeo; sin evidencia de servidores)",
  "fuentes": {
   "parte_1": {
    "archivo": "Linea Base - Analisis de Impacto _Parte1.xlsx",
    "hoja": "SLES15-ORA8-9",
    "filas": 143,
-   "sha256": "db68b10bdc858a5b27cb93e49000b21aef155cc8d13cc5e8834c162745e2f352"
+   "sha256": "dc714de96ca8df5a1901092c7d9a0c590cc779144f0030b5da3a719e8f746931"
   },
   "parte_2_matriz": {
    "archivo": "data/alcance/matriz_alcance.json",
-   "generado": "2026-11-10T12:20:22-05:00",
+   "generado": "2026-12-01T11:22:03-05:00",
    "nota": "No se modifica; se lee solo para solapamientos."
   },
   "cis": [
@@ -41740,7 +41740,7 @@
    "criterio_excel": null,
    "verificacion_ausencia": null,
    "observacion": null,
-   "exclusion_infraestructura": "USUARIOS: tux, aromero, csotomonte, jcastano · Motivo: Usuarios autorizados por Infraestructura para utilizar el comando su.",
+   "exclusion_infraestructura": "USUARIOS: tux, aromero, csotomonte, jcastano, cchaves, jcantor · Motivo: Usuarios autorizados por Infraestructura para utilizar el comando su.",
    "tipo_exclusion": "EXCEPCION_INFRAESTRUCTURA",
    "excepcion_estructurada": {
     "tipo": "USUARIOS",
@@ -41749,7 +41749,9 @@
      "tux",
      "aromero",
      "csotomonte",
-     "jcastano"
+     "jcastano",
+     "cchaves",
+     "jcantor"
     ],
     "valor": null,
     "motivo": "Usuarios autorizados por Infraestructura para utilizar el comando su.",
@@ -41831,7 +41833,7 @@
    "criterio_excel": null,
    "verificacion_ausencia": null,
    "observacion": null,
-   "exclusion_infraestructura": "USUARIOS: tux, aromero, csotomonte, jcastano · Motivo: Usuarios autorizados por Infraestructura para utilizar el comando su.",
+   "exclusion_infraestructura": "USUARIOS: tux, aromero, csotomonte, jcastano, cchaves, jcantor · Motivo: Usuarios autorizados por Infraestructura para utilizar el comando su.",
    "tipo_exclusion": "EXCEPCION_INFRAESTRUCTURA",
    "excepcion_estructurada": {
     "tipo": "USUARIOS",
@@ -41840,7 +41842,9 @@
      "tux",
      "aromero",
      "csotomonte",
-     "jcastano"
+     "jcastano",
+     "cchaves",
+     "jcantor"
     ],
     "valor": null,
     "motivo": "Usuarios autorizados por Infraestructura para utilizar el comando su.",
@@ -41922,7 +41926,7 @@
    "criterio_excel": null,
    "verificacion_ausencia": null,
    "observacion": null,
-   "exclusion_infraestructura": "USUARIOS: tux, aromero, csotomonte, jcastano · Motivo: Usuarios autorizados por Infraestructura para utilizar el comando su.",
+   "exclusion_infraestructura": "USUARIOS: tux, aromero, csotomonte, jcastano, cchaves, jcantor · Motivo: Usuarios autorizados por Infraestructura para utilizar el comando su.",
    "tipo_exclusion": "EXCEPCION_INFRAESTRUCTURA",
    "excepcion_estructurada": {
     "tipo": "USUARIOS",
@@ -41931,7 +41935,9 @@
      "tux",
      "aromero",
      "csotomonte",
-     "jcastano"
+     "jcastano",
+     "cchaves",
+     "jcantor"
     ],
     "valor": null,
     "motivo": "Usuarios autorizados por Infraestructura para utilizar el comando su.",
@@ -42013,7 +42019,7 @@
    "criterio_excel": null,
    "verificacion_ausencia": null,
    "observacion": null,
-   "exclusion_infraestructura": "USUARIOS: tux, aromero, csotomonte, jcastano · Motivo: Usuarios autorizados por Infraestructura para utilizar el comando su.",
+   "exclusion_infraestructura": "USUARIOS: tux, aromero, csotomonte, jcastano, cchaves, jcantor · Motivo: Usuarios autorizados por Infraestructura para utilizar el comando su.",
    "tipo_exclusion": "EXCEPCION_INFRAESTRUCTURA",
    "excepcion_estructurada": {
     "tipo": "USUARIOS",
@@ -42022,7 +42028,9 @@
      "tux",
      "aromero",
      "csotomonte",
-     "jcastano"
+     "jcastano",
+     "cchaves",
+     "jcantor"
     ],
     "valor": null,
     "motivo": "Usuarios autorizados por Infraestructura para utilizar el comando su.",
@@ -42104,7 +42112,7 @@
    "criterio_excel": null,
    "verificacion_ausencia": null,
    "observacion": null,
-   "exclusion_infraestructura": "USUARIOS: tux, aromero, csotomonte, jcastano · Motivo: Usuarios autorizados por Infraestructura para utilizar el comando su.",
+   "exclusion_infraestructura": "USUARIOS: tux, aromero, csotomonte, jcastano, cchaves, jcantor · Motivo: Usuarios autorizados por Infraestructura para utilizar el comando su.",
    "tipo_exclusion": "EXCEPCION_INFRAESTRUCTURA",
    "excepcion_estructurada": {
     "tipo": "USUARIOS",
@@ -42113,7 +42121,9 @@
      "tux",
      "aromero",
      "csotomonte",
-     "jcastano"
+     "jcastano",
+     "cchaves",
+     "jcantor"
     ],
     "valor": null,
     "motivo": "Usuarios autorizados por Infraestructura para utilizar el comando su.",
@@ -52162,7 +52172,7 @@
    "criterio_excel": "42 días o menos",
    "verificacion_ausencia": null,
    "observacion": null,
-   "exclusion_infraestructura": "USUARIOS: root, admin, tux, proactiva, iacolcoauto, ansible_test, halt, shutdown, sync, nfsnobody, nobody, oracle, postgres, pos, alktstwms, alktstems, aromero, csotomonte, jcastano · Motivo: Usuarios críticos que no deben ser afectados por la política de expiración de contraseñas (PASS_MAX_DAYS); aromero, csotomonte y jcastano aprobados por decisión de Infraestructura.",
+   "exclusion_infraestructura": "USUARIOS: root, admin, tux, proactiva, iacolcoauto, ansible_test, halt, shutdown, sync, nfsnobody, nobody, oracle, postgres, pos, alktstwms, alktstems, aromero, csotomonte, jcastano, cchaves, jcantor · Motivo: Usuarios críticos que no deben ser afectados por la política de expiración de contraseñas (PASS_MAX_DAYS); aromero, csotomonte y jcastano aprobados por decisión de Infraestructura.",
    "tipo_exclusion": "EXCEPCION_INFRAESTRUCTURA",
    "excepcion_estructurada": {
     "tipo": "USUARIOS",
@@ -52186,7 +52196,9 @@
      "alktstems",
      "aromero",
      "csotomonte",
-     "jcastano"
+     "jcastano",
+     "cchaves",
+     "jcantor"
     ],
     "valor": null,
     "motivo": "Usuarios críticos que no deben ser afectados por la política de expiración de contraseñas (PASS_MAX_DAYS); aromero, csotomonte y jcastano aprobados por decisión de Infraestructura.",
@@ -52270,7 +52282,7 @@
    "criterio_excel": "42 días o menos",
    "verificacion_ausencia": null,
    "observacion": null,
-   "exclusion_infraestructura": "USUARIOS: root, admin, tux, proactiva, iacolcoauto, ansible_test, halt, shutdown, sync, nfsnobody, nobody, oracle, postgres, pos, alktstwms, alktstems, aromero, csotomonte, jcastano · Motivo: Usuarios críticos que no deben ser afectados por la política de expiración de contraseñas (PASS_MAX_DAYS); aromero, csotomonte y jcastano aprobados por decisión de Infraestructura.",
+   "exclusion_infraestructura": "USUARIOS: root, admin, tux, proactiva, iacolcoauto, ansible_test, halt, shutdown, sync, nfsnobody, nobody, oracle, postgres, pos, alktstwms, alktstems, aromero, csotomonte, jcastano, cchaves, jcantor · Motivo: Usuarios críticos que no deben ser afectados por la política de expiración de contraseñas (PASS_MAX_DAYS); aromero, csotomonte y jcastano aprobados por decisión de Infraestructura.",
    "tipo_exclusion": "EXCEPCION_INFRAESTRUCTURA",
    "excepcion_estructurada": {
     "tipo": "USUARIOS",
@@ -52294,7 +52306,9 @@
      "alktstems",
      "aromero",
      "csotomonte",
-     "jcastano"
+     "jcastano",
+     "cchaves",
+     "jcantor"
     ],
     "valor": null,
     "motivo": "Usuarios críticos que no deben ser afectados por la política de expiración de contraseñas (PASS_MAX_DAYS); aromero, csotomonte y jcastano aprobados por decisión de Infraestructura.",
@@ -52378,7 +52392,7 @@
    "criterio_excel": "42 días o menos",
    "verificacion_ausencia": null,
    "observacion": null,
-   "exclusion_infraestructura": "USUARIOS: root, admin, tux, proactiva, iacolcoauto, ansible_test, halt, shutdown, sync, nfsnobody, nobody, oracle, postgres, pos, alktstwms, alktstems, aromero, csotomonte, jcastano · Motivo: Usuarios críticos que no deben ser afectados por la política de expiración de contraseñas (PASS_MAX_DAYS); aromero, csotomonte y jcastano aprobados por decisión de Infraestructura.",
+   "exclusion_infraestructura": "USUARIOS: root, admin, tux, proactiva, iacolcoauto, ansible_test, halt, shutdown, sync, nfsnobody, nobody, oracle, postgres, pos, alktstwms, alktstems, aromero, csotomonte, jcastano, cchaves, jcantor · Motivo: Usuarios críticos que no deben ser afectados por la política de expiración de contraseñas (PASS_MAX_DAYS); aromero, csotomonte y jcastano aprobados por decisión de Infraestructura.",
    "tipo_exclusion": "EXCEPCION_INFRAESTRUCTURA",
    "excepcion_estructurada": {
     "tipo": "USUARIOS",
@@ -52402,7 +52416,9 @@
      "alktstems",
      "aromero",
      "csotomonte",
-     "jcastano"
+     "jcastano",
+     "cchaves",
+     "jcantor"
     ],
     "valor": null,
     "motivo": "Usuarios críticos que no deben ser afectados por la política de expiración de contraseñas (PASS_MAX_DAYS); aromero, csotomonte y jcastano aprobados por decisión de Infraestructura.",
@@ -52486,7 +52502,7 @@
    "criterio_excel": "42 días o menos",
    "verificacion_ausencia": null,
    "observacion": null,
-   "exclusion_infraestructura": "USUARIOS: root, admin, tux, proactiva, iacolcoauto, ansible_test, halt, shutdown, sync, nfsnobody, nobody, oracle, postgres, pos, alktstwms, alktstems, aromero, csotomonte, jcastano · Motivo: Usuarios críticos que no deben ser afectados por la política de expiración de contraseñas (PASS_MAX_DAYS); aromero, csotomonte y jcastano aprobados por decisión de Infraestructura.",
+   "exclusion_infraestructura": "USUARIOS: root, admin, tux, proactiva, iacolcoauto, ansible_test, halt, shutdown, sync, nfsnobody, nobody, oracle, postgres, pos, alktstwms, alktstems, aromero, csotomonte, jcastano, cchaves, jcantor · Motivo: Usuarios críticos que no deben ser afectados por la política de expiración de contraseñas (PASS_MAX_DAYS); aromero, csotomonte y jcastano aprobados por decisión de Infraestructura.",
    "tipo_exclusion": "EXCEPCION_INFRAESTRUCTURA",
    "excepcion_estructurada": {
     "tipo": "USUARIOS",
@@ -52510,7 +52526,9 @@
      "alktstems",
      "aromero",
      "csotomonte",
-     "jcastano"
+     "jcastano",
+     "cchaves",
+     "jcantor"
     ],
     "valor": null,
     "motivo": "Usuarios críticos que no deben ser afectados por la política de expiración de contraseñas (PASS_MAX_DAYS); aromero, csotomonte y jcastano aprobados por decisión de Infraestructura.",
@@ -52594,7 +52612,7 @@
    "criterio_excel": "42 días o menos",
    "verificacion_ausencia": null,
    "observacion": null,
-   "exclusion_infraestructura": "USUARIOS: root, admin, tux, proactiva, iacolcoauto, ansible_test, halt, shutdown, sync, nfsnobody, nobody, oracle, postgres, pos, alktstwms, alktstems, aromero, csotomonte, jcastano · Motivo: Usuarios críticos que no deben ser afectados por la política de expiración de contraseñas (PASS_MAX_DAYS); aromero, csotomonte y jcastano aprobados por decisión de Infraestructura.",
+   "exclusion_infraestructura": "USUARIOS: root, admin, tux, proactiva, iacolcoauto, ansible_test, halt, shutdown, sync, nfsnobody, nobody, oracle, postgres, pos, alktstwms, alktstems, aromero, csotomonte, jcastano, cchaves, jcantor · Motivo: Usuarios críticos que no deben ser afectados por la política de expiración de contraseñas (PASS_MAX_DAYS); aromero, csotomonte y jcastano aprobados por decisión de Infraestructura.",
    "tipo_exclusion": "EXCEPCION_INFRAESTRUCTURA",
    "excepcion_estructurada": {
     "tipo": "USUARIOS",
@@ -52618,7 +52636,9 @@
      "alktstems",
      "aromero",
      "csotomonte",
-     "jcastano"
+     "jcastano",
+     "cchaves",
+     "jcantor"
     ],
     "valor": null,
     "motivo": "Usuarios críticos que no deben ser afectados por la política de expiración de contraseñas (PASS_MAX_DAYS); aromero, csotomonte y jcastano aprobados por decisión de Infraestructura.",
@@ -52702,7 +52722,7 @@
    "criterio_excel": "3",
    "verificacion_ausencia": null,
    "observacion": null,
-   "exclusion_infraestructura": "USUARIOS: root, proactiva, aromero, csotomonte, jcastano, tux · Motivo: Cuentas aprobadas por Infraestructura como excepción a los días mínimos entre cambios de contraseña (PASS_MIN_DAYS).",
+   "exclusion_infraestructura": "USUARIOS: root, proactiva, aromero, csotomonte, jcastano, tux, cchaves, jcantor · Motivo: Cuentas aprobadas por Infraestructura como excepción a los días mínimos entre cambios de contraseña (PASS_MIN_DAYS).",
    "tipo_exclusion": "EXCEPCION_INFRAESTRUCTURA",
    "excepcion_estructurada": {
     "tipo": "USUARIOS",
@@ -52713,7 +52733,9 @@
      "aromero",
      "csotomonte",
      "jcastano",
-     "tux"
+     "tux",
+     "cchaves",
+     "jcantor"
     ],
     "valor": null,
     "motivo": "Cuentas aprobadas por Infraestructura como excepción a los días mínimos entre cambios de contraseña (PASS_MIN_DAYS).",
@@ -52797,7 +52819,7 @@
    "criterio_excel": "3",
    "verificacion_ausencia": null,
    "observacion": null,
-   "exclusion_infraestructura": "USUARIOS: root, proactiva, aromero, csotomonte, jcastano, tux · Motivo: Cuentas aprobadas por Infraestructura como excepción a los días mínimos entre cambios de contraseña (PASS_MIN_DAYS).",
+   "exclusion_infraestructura": "USUARIOS: root, proactiva, aromero, csotomonte, jcastano, tux, cchaves, jcantor · Motivo: Cuentas aprobadas por Infraestructura como excepción a los días mínimos entre cambios de contraseña (PASS_MIN_DAYS).",
    "tipo_exclusion": "EXCEPCION_INFRAESTRUCTURA",
    "excepcion_estructurada": {
     "tipo": "USUARIOS",
@@ -52808,7 +52830,9 @@
      "aromero",
      "csotomonte",
      "jcastano",
-     "tux"
+     "tux",
+     "cchaves",
+     "jcantor"
     ],
     "valor": null,
     "motivo": "Cuentas aprobadas por Infraestructura como excepción a los días mínimos entre cambios de contraseña (PASS_MIN_DAYS).",
@@ -52892,7 +52916,7 @@
    "criterio_excel": "3",
    "verificacion_ausencia": null,
    "observacion": null,
-   "exclusion_infraestructura": "USUARIOS: root, proactiva, aromero, csotomonte, jcastano, tux · Motivo: Cuentas aprobadas por Infraestructura como excepción a los días mínimos entre cambios de contraseña (PASS_MIN_DAYS).",
+   "exclusion_infraestructura": "USUARIOS: root, proactiva, aromero, csotomonte, jcastano, tux, cchaves, jcantor · Motivo: Cuentas aprobadas por Infraestructura como excepción a los días mínimos entre cambios de contraseña (PASS_MIN_DAYS).",
    "tipo_exclusion": "EXCEPCION_INFRAESTRUCTURA",
    "excepcion_estructurada": {
     "tipo": "USUARIOS",
@@ -52903,7 +52927,9 @@
      "aromero",
      "csotomonte",
      "jcastano",
-     "tux"
+     "tux",
+     "cchaves",
+     "jcantor"
     ],
     "valor": null,
     "motivo": "Cuentas aprobadas por Infraestructura como excepción a los días mínimos entre cambios de contraseña (PASS_MIN_DAYS).",
@@ -52987,7 +53013,7 @@
    "criterio_excel": "3",
    "verificacion_ausencia": null,
    "observacion": null,
-   "exclusion_infraestructura": "USUARIOS: root, proactiva, aromero, csotomonte, jcastano, tux · Motivo: Cuentas aprobadas por Infraestructura como excepción a los días mínimos entre cambios de contraseña (PASS_MIN_DAYS).",
+   "exclusion_infraestructura": "USUARIOS: root, proactiva, aromero, csotomonte, jcastano, tux, cchaves, jcantor · Motivo: Cuentas aprobadas por Infraestructura como excepción a los días mínimos entre cambios de contraseña (PASS_MIN_DAYS).",
    "tipo_exclusion": "EXCEPCION_INFRAESTRUCTURA",
    "excepcion_estructurada": {
     "tipo": "USUARIOS",
@@ -52998,7 +53024,9 @@
      "aromero",
      "csotomonte",
      "jcastano",
-     "tux"
+     "tux",
+     "cchaves",
+     "jcantor"
     ],
     "valor": null,
     "motivo": "Cuentas aprobadas por Infraestructura como excepción a los días mínimos entre cambios de contraseña (PASS_MIN_DAYS).",
@@ -53082,7 +53110,7 @@
    "criterio_excel": "3",
    "verificacion_ausencia": null,
    "observacion": null,
-   "exclusion_infraestructura": "USUARIOS: root, proactiva, aromero, csotomonte, jcastano, tux · Motivo: Cuentas aprobadas por Infraestructura como excepción a los días mínimos entre cambios de contraseña (PASS_MIN_DAYS).",
+   "exclusion_infraestructura": "USUARIOS: root, proactiva, aromero, csotomonte, jcastano, tux, cchaves, jcantor · Motivo: Cuentas aprobadas por Infraestructura como excepción a los días mínimos entre cambios de contraseña (PASS_MIN_DAYS).",
    "tipo_exclusion": "EXCEPCION_INFRAESTRUCTURA",
    "excepcion_estructurada": {
     "tipo": "USUARIOS",
@@ -53093,7 +53121,9 @@
      "aromero",
      "csotomonte",
      "jcastano",
-     "tux"
+     "tux",
+     "cchaves",
+     "jcantor"
     ],
     "valor": null,
     "motivo": "Cuentas aprobadas por Infraestructura como excepción a los días mínimos entre cambios de contraseña (PASS_MIN_DAYS).",
